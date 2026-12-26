@@ -1,0 +1,4 @@
+{"name":"server","private":true,"type":"module",
+"scripts":{"dev":"tsx watch src/index.ts","eval":"tsx src/evaluate.ts"},
+"dependencies":{"express":"^4.21.0","mailparser":"^3.7.0"},
+"devDependencies":{"tsx":"^4.19.0","typescript":"^5.6.0","@types/express":"^4.17.21","@types/mailparser":"^3.4.4","@types/node":"^24.0.0"}}
